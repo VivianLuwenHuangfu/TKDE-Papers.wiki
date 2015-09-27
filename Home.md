@@ -1,3 +1,4 @@
+Issue10, 2015
 * A Critical-Time-Point Approach to All-Departure-Time Lagrangian Shortest Paths
 Gunturi, V.M. ; Shekhar, S. ; Yang, K.
 Publication Year: 2015 , Page(s): 2591	- 2603
